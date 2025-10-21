@@ -1,0 +1,3 @@
+g++ main.cpp -Iinclude -lwinmm -o AudioProcessor
+
+.\AudioProcessor.exe
